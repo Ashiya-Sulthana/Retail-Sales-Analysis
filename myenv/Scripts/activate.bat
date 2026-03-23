@@ -8,7 +8,7 @@ if defined _OLD_CODEPAGE (
     "%SystemRoot%\System32\chcp.com" 65001 > nul
 )
 
-set VIRTUAL_ENV=C:\Users\ssksr\Desktop\Geocart-Sales-Insights\myenv
+set VIRTUAL_ENV=C:\Users\ashiy\OneDrive\Desktop\Retail-Sales-Analysis\myenv
 
 if not defined PROMPT set PROMPT=$P$G
 
